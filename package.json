@@ -1,0 +1,33 @@
+{
+  "name": "agent-instruction-slimming",
+  "version": "1.0.0",
+  "description": "AgentSkill: reduce instruction files without losing coverage - lever order, verbatim subset, joint marker accounting",
+  "keywords": [
+    "agent-skills",
+    "agents-md",
+    "ai-agents",
+    "claude-code",
+    "context-engineering",
+    "cursor",
+    "llm",
+    "prompt-engineering"
+  ],
+  "license": "MIT",
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "MAPPING.md",
+    "references/",
+    "scripts/",
+    "examples/",
+    "benchmarks/"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cengcengcai-creator/agent-instruction-slimming.git"
+  },
+  "homepage": "https://github.com/cengcengcai-creator/agent-instruction-slimming",
+  "bugs": {
+    "url": "https://github.com/cengcengcai-creator/agent-instruction-slimming/issues"
+  }
+}
